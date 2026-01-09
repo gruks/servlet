@@ -145,17 +145,23 @@
             <form action="<%= request.getContextPath() %>/addStudent" method="post">
                 <div class="form-group">
                     <label for="name">Student Name:</label>
-                    <input type="text" id="name" name="name" required>
+                    <input type="text" id="name" name="name" 
+                           value="<%= request.getAttribute("clearForm") != null ? "" : (request.getAttribute("name") != null ? request.getAttribute("name") : "") %>" 
+                           required>
                 </div>
                 
                 <div class="form-group">
                     <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="email" 
+                           value="<%= request.getAttribute("clearForm") != null ? "" : (request.getAttribute("email") != null ? request.getAttribute("email") : "") %>" 
+                           required>
                 </div>
                 
                 <div class="form-group">
                     <label for="course">Course:</label>
-                    <input type="text" id="course" name="course" required>
+                    <input type="text" id="course" name="course" 
+                           value="<%= request.getAttribute("clearForm") != null ? "" : (request.getAttribute("course") != null ? request.getAttribute("course") : "") %>" 
+                           required>
                 </div>
                 
                 <button type="submit" class="btn">Add Student</button>

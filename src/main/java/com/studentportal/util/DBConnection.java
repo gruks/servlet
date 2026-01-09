@@ -3,21 +3,17 @@ package com.studentportal.util;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
-import io.github.cdimascio.dotenv.Dotenv;
 
 /**
- * Utility class to manage database connections
- * Uses Singleton pattern to ensure single connection instance
+ * Simple database connection utility
+ * Connects directly to student_portal_db with root user
  */
 public class DBConnection {
     
-    // Load environment variables from .env file
-    private static final Dotenv dotenv = Dotenv.configure().load();
-    
-    // Database credentials from environment variables
-    private static final String URL = dotenv.get("URL");
-    private static final String USERNAME = dotenv.get("USERNAME");
-    private static final String PASSWORD = dotenv.get("PASSWORD"); 
+    // Database credentials - UPDATE THESE VALUES IF NEEDED
+    private static final String URL = "jdbc:mysql://localhost:3306/student_portal_db";
+    private static final String USERNAME = "root";
+    private static final String PASSWORD = "@estheticSQL1";
     
     /**
      * Establishes and returns a database connection
@@ -28,9 +24,24 @@ public class DBConnection {
         try {
             // Load MySQL JDBC Driver
             Class.forName("com.mysql.cj.jdbc.Driver");
-            return DriverManager.getConnection(URL, USERNAME, PASSWORD);
+            
+            System.out.println("Connecting to database...");
+            System.out.println("URL: " + URL);
+            System.out.println("Username: " + USERNAME);
+            
+            Connection connection = DriverManager.getConnection(URL, USERNAME, PASSWORD);
+            System.out.println("✓ Database connection successful!");
+            return connection;
+            
         } catch (ClassNotFoundException e) {
+            System.err.println("✗ MySQL JDBC Driver not found");
             throw new SQLException("MySQL JDBC Driver not found", e);
+        } catch (SQLException e) {
+            System.err.println("✗ Database connection failed:");
+            System.err.println("URL: " + URL);
+            System.err.println("Username: " + USERNAME);
+            System.err.println("Error: " + e.getMessage());
+            throw e;
         }
     }
     

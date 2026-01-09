@@ -38,14 +38,24 @@ public class StudentDAO {
             int rowsAffected = statement.executeUpdate();
             isAdded = rowsAffected > 0;
             
+            System.out.println("Student added successfully: " + student.getName());
+            
         } catch (SQLException e) {
+            System.err.println("Error adding student: " + e.getMessage());
             e.printStackTrace();
+            
+            // Check if it's a duplicate email error
+            if (e.getMessage().contains("Duplicate entry")) {
+                throw new RuntimeException("Email already exists. Please use a different email.");
+            } else {
+                throw new RuntimeException("Database error: " + e.getMessage());
+            }
         } finally {
             try {
                 if (statement != null) statement.close();
                 if (connection != null) connection.close();
             } catch (SQLException e) {
-                e.printStackTrace();
+                System.err.println("Error closing database resources: " + e.getMessage());
             }
         }
         

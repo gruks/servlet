@@ -1,6 +1,7 @@
 E:\Projects\servlet\src\main\java\com\studentportal\util\DBConnection.java
 E:\Projects\servlet\src\main\java\com\studentportal\model\Student.java
 E:\Projects\servlet\src\main\java\com\studentportal\dao\StudentDAO.java
+E:\Projects\servlet\src\main\java\com\studentportal\util\DBConnectionSimple.java
 E:\Projects\servlet\src\main\java\com\studentportal\servlet\TestDBServlet.java
 E:\Projects\servlet\src\main\java\com\studentportal\servlet\AddStudentServlet.java
 E:\Projects\servlet\src\main\java\com\studentportal\servlet\DeleteStudentServlet.java

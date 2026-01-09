@@ -1,4 +1,5 @@
 com\studentportal\model\Student.class
+com\studentportal\util\DBConnectionSimple.class
 com\studentportal\servlet\AddStudentServlet.class
 com\studentportal\dao\StudentDAO.class
 com\studentportal\servlet\DeleteStudentServlet.class

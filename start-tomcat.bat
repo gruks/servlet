@@ -13,7 +13,7 @@ call "%CATALINA_HOME%\bin\startup.bat"
 
 echo.
 echo Tomcat should be starting...
-echo Access your application at: http://localhost:8080/StudentManagementPortal/login.jsp
+echo Access your application at: http://localhost:8080/StudentManagementPortal/
 echo.
 echo Press any key to continue...
 pause
