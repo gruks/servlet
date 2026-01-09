@@ -116,10 +116,6 @@
 <body>
     <div class="navbar">
         <h1>Student Management Portal</h1>
-        <div class="user-info">
-            <span>Welcome, <%= session.getAttribute("username") %>!</span>
-            <a href="<%= request.getContextPath() %>/logout">Logout</a>
-        </div>
     </div>
 
     <div class="container">

@@ -1,13 +1,8 @@
 com\studentportal\model\Student.class
 com\studentportal\servlet\AddStudentServlet.class
-com\studentportal\servlet\UpdateStudentServlet.class
-com\studentportal\dao\UserDAO.class
-com\studentportal\model\User.class
-com\studentportal\filter\AuthenticationFilter.class
-com\studentportal\servlet\LogoutServlet.class
-com\studentportal\servlet\LoginServlet.class
 com\studentportal\dao\StudentDAO.class
 com\studentportal\servlet\DeleteStudentServlet.class
+com\studentportal\servlet\UpdateStudentServlet.class
 com\studentportal\servlet\TestDBServlet.class
 com\studentportal\servlet\ViewStudentsServlet.class
 com\studentportal\util\DBConnection.class

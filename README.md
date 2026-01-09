@@ -4,9 +4,9 @@ A complete Java web application demonstrating CRUD operations using Java Servlet
 
 ## Features
 
-- **User Authentication**: Secure login/logout with session management
 - **Student CRUD Operations**: Create, Read, Update, Delete student records
-- **Security**: SQL injection prevention using PreparedStatements
+- **Database Integration**: MySQL database with JDBC connectivity
+- **Environment Configuration**: Uses .env file for database credentials
 - **MVC Architecture**: Clean separation of concerns
 - **Responsive UI**: Modern CSS styling for all pages
 
@@ -118,26 +118,20 @@ mvn package
 
 Open browser and navigate to:
 ```
-http://localhost:8080/StudentManagementPortal/login.jsp
+http://localhost:8080/StudentManagementPortal/
 ```
-
-**Demo Credentials:**
-- Username: `admin`
-- Password: `admin123`
 
 ## Usage
 
-1. **Login**: Use demo credentials to access the system
-2. **Dashboard**: Navigate between different sections
-3. **Add Student**: Register new students with name, email, and course
-4. **View Students**: See all registered students in a table format
-5. **Update Student**: Edit existing student information
-6. **Delete Student**: Remove students from the system
-7. **Logout**: Securely end your session
+1. **Dashboard**: Navigate between different sections
+2. **Add Student**: Register new students with name, email, and course
+3. **View Students**: See all registered students in a table format
+4. **Update Student**: Edit existing student information
+5. **Delete Student**: Remove students from the system
 
 ## Security Features
 
-- **Session-based Authentication**: Protects all CRUD operations
+- **SQL Injection Prevention**: All queries use PreparedStatements
 - **Authentication Filter**: Automatically redirects unauthorized users
 - **SQL Injection Prevention**: All queries use PreparedStatements
 - **Input Validation**: Client-side and server-side validation

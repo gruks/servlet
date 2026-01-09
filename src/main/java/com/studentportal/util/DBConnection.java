@@ -3,6 +3,7 @@ package com.studentportal.util;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
+import io.github.cdimascio.dotenv.Dotenv;
 
 /**
  * Utility class to manage database connections
@@ -10,10 +11,13 @@ import java.sql.SQLException;
  */
 public class DBConnection {
     
-    // Database credentials - UPDATE THESE BASED ON YOUR MySQL SETUP
-    private static final String URL = "jdbc:mysql://localhost:3306/student_portal_db";
-    private static final String USERNAME = "root";
-    private static final String PASSWORD = "@estheticSQL1"; // Change this
+    // Load environment variables from .env file
+    private static final Dotenv dotenv = Dotenv.configure().load();
+    
+    // Database credentials from environment variables
+    private static final String URL = dotenv.get("URL");
+    private static final String USERNAME = dotenv.get("USERNAME");
+    private static final String PASSWORD = dotenv.get("PASSWORD"); 
     
     /**
      * Establishes and returns a database connection

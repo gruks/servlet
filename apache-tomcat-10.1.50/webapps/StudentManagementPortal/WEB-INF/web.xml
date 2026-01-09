@@ -10,7 +10,7 @@
     
     <!-- Welcome file list -->
     <welcome-file-list>
-        <welcome-file>login.jsp</welcome-file>
+        <welcome-file>dashboard.jsp</welcome-file>
     </welcome-file-list>
     
     <!-- Session timeout (30 minutes) -->

@@ -75,7 +75,7 @@ public class TestDBServlet extends HttpServlet {
             out.println("</ul>");
         }
         
-        out.println("<p><a href='" + request.getContextPath() + "/login.jsp'>Back to Login</a></p>");
+        out.println("<p><a href='" + request.getContextPath() + "/dashboard.jsp'>Back to Dashboard</a></p>");
         out.println("</body></html>");
     }
 }
